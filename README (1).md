@@ -1,4 +1,4 @@
-# ML_task2
+# Ml_task_002
 # 📊 Customer Churn Prediction using Machine Learning
 
 ## 🚀 Project Overview
